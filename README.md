@@ -503,7 +503,7 @@ What is left:
 - **The assistant is slow.** An 8B model on CPU still takes tens of seconds to
   finish. Streaming turns the wait into reading time; it does not make it fast.
 - **Rate limiting and the expiry sweep are in-process.** Single instance only.
-- **No tests, no type checking.** The only gate is `eslint`.
+- **Limited test coverage.** Run `cd backend` and then `npm test` with Node 24 to check account provisioning and settings isolation in an in-memory SQLite database. There is no type checking.
 
 The full list, with the reasoning behind each:
 **[ARCHITECTURE.md → Known v1 tradeoffs](./ARCHITECTURE.md#known-v1-tradeoffs)**
